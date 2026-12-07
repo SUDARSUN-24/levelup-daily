@@ -8,6 +8,15 @@
 
 Free, no account, no tracking, and it works offline once loaded. Your progress and your photo stay in your own browser.
 
+| | |
+| --- | --- |
+| **What it is** | A habit tracker that works like an RPG, with goals, a journal and seven short brain games |
+| **Live** | https://sudarsun-24.github.io/levelup-daily/ |
+| **Stack** | HTML, CSS and JavaScript (ES modules, no framework, no build step), Canvas 2D, Web Audio API, MediaPipe, a service worker |
+| **Run it** | `npm start`, then open http://localhost:5173. See [Run it locally](#run-it-locally) |
+| **Tests** | `npm test` (40 unit tests for the game rules). They run on GitHub Actions for every push |
+| **What I built** | I built all of it myself: the design, the game rules, the brain games, the photo glow-up and the tests |
+
 ![Home: day score ring, level, streak and XP, the next tasks to tick off, and today's three brain games](docs/screenshots/desktop-home.webp)
 
 | Focus: games instead of scrolling | On a phone | Focus on a phone |
