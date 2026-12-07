@@ -81,7 +81,7 @@ Plain HTML, CSS and JavaScript (ES modules), no framework and no build step.
 ## Quality
 
 - **40 unit tests** for the game rules (including the Focus games: daily picks, XP once a day, best scores, stages, drops, brain rank, the title check, saving): XP and levels, streaks and bonuses, the day rollover, perfect days, achievements, goals, the journal, body-care rewards, how habits build and fade on the portrait, face shapes, the scanned face mesh, input cleaning and loading old saves. Run them with `npm test` (Node 20+).
-- **140 browser checks** run with Playwright. They cover:
+- **Browser checks.** Before each release I checked the app in Chrome with Playwright scripts that I ran on my laptop. They are not in this repo, so only the 40 unit tests run on GitHub. The checks cover:
   - creating a hero, completing tasks, undo and levelling up;
   - the dock, the Pending / Done / All switch, goals (adding, stepping, reaching, deleting and undo) and the journal (saving, updating and reloading);
   - the new-day reset;
