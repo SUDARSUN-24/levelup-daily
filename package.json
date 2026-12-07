@@ -9,5 +9,5 @@
     "start": "npx --yes serve -l 5173 ."
   },
   "author": "Sudasun (SUDARSUN-24)",
-  "license": "MIT"
+  "license": "UNLICENSED"
 }
